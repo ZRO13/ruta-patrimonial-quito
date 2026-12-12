@@ -1,0 +1,13 @@
+# Entornos y caché de Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secretos y variables de entorno
+.env
+
+# Bases vectoriales locales y archivos temporales/caché
+chroma_db/
+chroma_test/
+embeddings_cache.pkl

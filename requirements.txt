@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+langchain-chroma
+chromadb
+langgraph
+osmnx
+scikit-learn
+folium
+pillow
+pandas
+python-dotenv
