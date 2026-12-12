@@ -11,3 +11,4 @@ __pycache__/
 chroma_db/
 chroma_test/
 embeddings_cache.pkl
+mapa_ruta.html

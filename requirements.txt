@@ -9,3 +9,5 @@ folium
 pillow
 pandas
 python-dotenv
+streamlit
+numpy

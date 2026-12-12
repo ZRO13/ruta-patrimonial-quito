@@ -18,6 +18,11 @@ Asistente conversacional para **Ruta Patrimonial Quito** que recomienda atractiv
    python indexar_chroma.py
    ```
 5. Ejecutar `Proyecto.ipynb` completo de principio a fin (cargará `normativa` y `lugares` desde `./chroma_db` en 1 segundo).
+6. Para iniciar la interfaz web en Streamlit:
+   ```bash
+   streamlit run app.py
+   ```
+   En despliegue (por ejemplo, Streamlit Community Cloud), configura `GOOGLE_API_KEY` en los *Secrets* de la plataforma (usando `.env.example` como referencia).
 
 ## 🏗️ Arquitectura del Sistema
 
