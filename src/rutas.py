@@ -28,10 +28,13 @@ DIAS_SEMANA = {
     "domingo": 6,
 }
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+DEFAULT_GRAPHML_PATH = BASE_DIR / "datos_mapa" / "grafo_centro_historico_walk.graphml"
+DEFAULT_MAPA_HTML = BASE_DIR / "mapa_ruta.html"
 _GRAFO_CACHE: nx.MultiDiGraph | None = None
 
 
-def cargar_grafo(ruta_graphml: str | Path = "datos_mapa/grafo_centro_historico_walk.graphml") -> nx.MultiDiGraph:
+def cargar_grafo(ruta_graphml: str | Path = DEFAULT_GRAPHML_PATH) -> nx.MultiDiGraph:
     """Carga el grafo peatonal desde GraphML (con caché en memoria)."""
     global _GRAFO_CACHE
     if _GRAFO_CACHE is None:
@@ -271,51 +274,67 @@ def generar_mapa_folium(
     G: nx.MultiDiGraph,
     inicio: dict[str, Any],
     itinerario: list[dict[str, Any]],
-    salida_html: str | Path = "mapa_ruta.html",
+    salida_html: str | Path = DEFAULT_MAPA_HTML,
 ) -> str:
-    """Genera `mapa_ruta.html` con PolyLine del recorrido peatonal y marcadores numerados."""
-    mapa = folium.Map(location=[inicio["lat"], inicio["lon"]], zoom_start=15, tiles=None)
+    """Genera `mapa_ruta.html` con OpenStreetMap, recorrido por tramos, marcadores numerados y zoom con margen."""
+    mapa = folium.Map(location=[inicio["lat"], inicio["lon"]], zoom_start=16, tiles="OpenStreetMap")
     folium.TileLayer(
         tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
         attr="Tiles &copy; Esri",
-        name="Esri World Street Map",
+        name="Esri Street",
         max_zoom=19,
+        show=False,
     ).add_to(mapa)
-    
 
     folium.Marker(
         [inicio["lat"], inicio["lon"]],
-        popup=f"Inicio: {inicio.get('nombre', 'Punto de partida')}",
+        popup=f"<b>Inicio:</b> {inicio.get('nombre', 'Punto de partida')}",
+        tooltip=f"Inicio: {inicio.get('nombre', 'Punto de partida')}",
         icon=folium.Icon(color="green", icon="play"),
     ).add_to(mapa)
 
     puntos = [inicio] + itinerario
-    coords_ruta: list[tuple[float, float]] = []
-
     for i in range(len(puntos) - 1):
         u = ox.distance.nearest_nodes(G, puntos[i]["lon"], puntos[i]["lat"])
         v = ox.distance.nearest_nodes(G, puntos[i + 1]["lon"], puntos[i + 1]["lat"])
         try:
             camino = nx.shortest_path(G, u, v, weight="length")
-            coords_ruta.extend((G.nodes[n]["y"], G.nodes[n]["x"]) for n in camino)
+            coords = [(G.nodes[n]["y"], G.nodes[n]["x"]) for n in camino]
+            folium.PolyLine(coords, color="#2980b9", weight=5, opacity=0.85).add_to(mapa)
         except nx.NetworkXNoPath:
-            coords_ruta.append((puntos[i]["lat"], puntos[i]["lon"]))
-            coords_ruta.append((puntos[i + 1]["lat"], puntos[i + 1]["lon"]))
-
-    if coords_ruta:
-        folium.PolyLine(coords_ruta, color="blue", weight=4, opacity=0.8).add_to(mapa)
+            folium.PolyLine(
+                [(puntos[i]["lat"], puntos[i]["lon"]), (puntos[i + 1]["lat"], puntos[i + 1]["lon"])],
+                color="gray",
+                weight=3,
+                dash_array="6",
+            ).add_to(mapa)
 
     for idx, parada in enumerate(itinerario, start=1):
         popup_html = (
             f"<b>{idx}. {parada['nombre']}</b><br>"
             f"Llegada: {parada['llegada']} | Salida: {parada['salida']}<br>"
-            f"Interés: {parada['interes']:.2f}"
+            f"Caminata: {parada.get('caminata_min', 0)} min | Entrada: ${parada.get('costo_usd', 0):.2f}"
+        )
+        icono_numerado = folium.DivIcon(
+            html=(
+                '<div style="background:#c0392b;color:white;border-radius:50%;width:26px;height:26px;'
+                'text-align:center;line-height:22px;font-weight:bold;border:2px solid white;'
+                f'box-shadow:0 1px 4px rgba(0,0,0,0.4);">{idx}</div>'
+            )
         )
         folium.Marker(
             [parada["lat"], parada["lon"]],
-            popup=folium.Popup(popup_html, max_width=250),
-            icon=folium.Icon(color="red", icon="info-sign"),
+            popup=folium.Popup(popup_html, max_width=260),
+            tooltip=f"{idx}. {parada['nombre']} ({parada['llegada']})",
+            icon=icono_numerado,
         ).add_to(mapa)
+
+    folium.LayerControl(collapsed=True).add_to(mapa)
+
+    lats = [p["lat"] for p in puntos]
+    lons = [p["lon"] for p in puntos]
+    if lats and lons:
+        mapa.fit_bounds([[min(lats), min(lons)], [max(lats), max(lons)]], padding=(35, 35))
 
     mapa.save(str(salida_html))
     return str(salida_html)

@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_7fecbecfb71517618b6eb2cd33afa73a {
+                #map_0665c9ad7cb5147a25574d4ece9e5521 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -257,32 +257,23 @@
     
             
         
-    
-            
-        
-    
-            
-        
-    
-            
-        
 </head>
 <body>
     
     
-            <div class="folium-map" id="map_7fecbecfb71517618b6eb2cd33afa73a" ></div>
+            <div class="folium-map" id="map_0665c9ad7cb5147a25574d4ece9e5521" ></div>
         
 </body>
 <script>
     
     
-            var map_7fecbecfb71517618b6eb2cd33afa73a = L.map(
-                "map_7fecbecfb71517618b6eb2cd33afa73a",
+            var map_0665c9ad7cb5147a25574d4ece9e5521 = L.map(
+                "map_0665c9ad7cb5147a25574d4ece9e5521",
                 {
                     center: [-0.2201, -78.5123],
                     crs: L.CRS.EPSG3857,
                     ...{
-  "zoom": 15,
+  "zoom": 16,
   "zoomControl": true,
   "preferCanvas": false,
 }
@@ -294,7 +285,27 @@
 
         
     
-            var tile_layer_14ee311fd6ba8e9c02f85ff43e6a978d = L.tileLayer(
+            var tile_layer_792b71840791cc812db011c2784c6ccb = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_792b71840791cc812db011c2784c6ccb.addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
+        
+    
+            var tile_layer_1ab5288a114e2eb3a712f618602d6b92 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -311,17 +322,14 @@
             );
         
     
-            tile_layer_14ee311fd6ba8e9c02f85ff43e6a978d.addTo(map_7fecbecfb71517618b6eb2cd33afa73a);
-        
-    
-            var marker_c35bb1883dddcee0c559a7efd601d373 = L.marker(
+            var marker_4f4eb688a15e2fb97ff3c2dc69a3105b = L.marker(
                 [-0.2201, -78.5123],
                 {
 }
-            ).addTo(map_7fecbecfb71517618b6eb2cd33afa73a);
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
         
     
-            var icon_c77a7c79d9c3e5254cffc7cbac2543fc = L.AwesomeMarkers.icon(
+            var icon_7c825dfab4600b4c4513e317eaacb390 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -332,25 +340,35 @@
             );
         
     
-        var popup_a56d6e7545db30aea7ce9ea15e312784 = L.popup({
+        var popup_4c40a627b6ef97871c0ca93d9966e175 = L.popup({
   "maxWidth": "100%",
 });
 
         
             
-                var html_d07523601f389e3fbbfbc51d2ab85104 = $(`<div id="html_d07523601f389e3fbbfbc51d2ab85104" style="width: 100.0%; height: 100.0%;">Inicio: Plaza Grande</div>`)[0];
-                popup_a56d6e7545db30aea7ce9ea15e312784.setContent(html_d07523601f389e3fbbfbc51d2ab85104);
+                var html_0201bb2e7ea50cf7dd94ebaffcadf2b5 = $(`<div id="html_0201bb2e7ea50cf7dd94ebaffcadf2b5" style="width: 100.0%; height: 100.0%;"><b>Inicio:</b> Plaza Grande</div>`)[0];
+                popup_4c40a627b6ef97871c0ca93d9966e175.setContent(html_0201bb2e7ea50cf7dd94ebaffcadf2b5);
             
         
 
-        marker_c35bb1883dddcee0c559a7efd601d373.bindPopup(popup_a56d6e7545db30aea7ce9ea15e312784)
+        marker_4f4eb688a15e2fb97ff3c2dc69a3105b.bindPopup(popup_4c40a627b6ef97871c0ca93d9966e175)
         ;
 
         
     
     
+            marker_4f4eb688a15e2fb97ff3c2dc69a3105b.bindTooltip(
+                `<div>
+                     Inicio: Plaza Grande
+                 </div>`,
                 {
-                    const element = marker_c35bb1883dddcee0c559a7efd601d373.getElement();
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_4f4eb688a15e2fb97ff3c2dc69a3105b.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -358,52 +376,69 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c35bb1883dddcee0c559a7efd601d373.setIcon(icon_c77a7c79d9c3e5254cffc7cbac2543fc);
+                marker_4f4eb688a15e2fb97ff3c2dc69a3105b.setIcon(icon_7c825dfab4600b4c4513e317eaacb390);
             
     
-            var poly_line_0e0fafeb4e6d0f322b6a60468a76cd8e = L.polyline(
-                [[-0.220141, -78.5121613], [-0.2202999, -78.5123227], [-0.2201414, -78.5127329], [-0.2201653, -78.5127533], [-0.2212138, -78.5136468], [-0.2212138, -78.5136468], [-0.2206116, -78.5142979], [-0.2206319, -78.5143159], [-0.2206283, -78.514321], [-0.2205647, -78.514421], [-0.2212628, -78.5150293], [-0.2212636, -78.5150648], [-0.2209942, -78.515344], [-0.2209676, -78.5153841], [-0.2209278, -78.515447], [-0.2209278, -78.515447], [-0.2209841, -78.515492], [-0.2209982, -78.5154794], [-0.2216861, -78.5160021], [-0.2216874, -78.5160264]],
-                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 4}
-            ).addTo(map_7fecbecfb71517618b6eb2cd33afa73a);
+            var poly_line_d33ccb7dec221f5a9dc55e75a052bf11 = L.polyline(
+                [[-0.220141, -78.5121613], [-0.2202999, -78.5123227], [-0.2201414, -78.5127329], [-0.2201653, -78.5127533], [-0.2212138, -78.5136468]],
+                {"bubblingMouseEvents": true, "color": "#2980b9", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2980b9", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
         
     
-            var marker_8366215017dfb0e08aff820a24a313f3 = L.marker(
+            var poly_line_c3d0d58570420304ab7071ceff6e9f61 = L.polyline(
+                [[-0.2212138, -78.5136468], [-0.2206116, -78.5142979], [-0.2206319, -78.5143159], [-0.2206283, -78.514321], [-0.2205647, -78.514421], [-0.2212628, -78.5150293], [-0.2212636, -78.5150648], [-0.2209942, -78.515344], [-0.2209676, -78.5153841], [-0.2209278, -78.515447]],
+                {"bubblingMouseEvents": true, "color": "#2980b9", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2980b9", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
+        
+    
+            var poly_line_b484c9bd24b3e0fbb5e5527a08b2f6f0 = L.polyline(
+                [[-0.2209278, -78.515447], [-0.2209841, -78.515492], [-0.2209982, -78.5154794], [-0.2216861, -78.5160021], [-0.2216874, -78.5160264]],
+                {"bubblingMouseEvents": true, "color": "#2980b9", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2980b9", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
+        
+    
+            var marker_60162c9956ed8636b75d3f19c2954ce8 = L.marker(
                 [-0.221, -78.5137],
                 {
 }
-            ).addTo(map_7fecbecfb71517618b6eb2cd33afa73a);
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
         
     
-            var icon_8ce92057ecd7e8fdd18cbe1dc58f2d17 = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
+            var div_icon_0a9eed320ef7347c1cd727e8bc2d98f4 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#c0392b;color:white;border-radius:50%;width:26px;height:26px;text-align:center;line-height:22px;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,0.4);\"\u003e1\u003c/div\u003e",
+  "className": "empty",
+});
         
     
-        var popup_7dd07342f605d47b5567a19393c665d9 = L.popup({
-  "maxWidth": 250,
+        var popup_fc78c833e793f46d010629d05c4089d1 = L.popup({
+  "maxWidth": 260,
 });
 
         
             
-                var html_81605438cfd6c09592868b3d64c61bfc = $(`<div id="html_81605438cfd6c09592868b3d64c61bfc" style="width: 100.0%; height: 100.0%;"><b>1. Iglesia de la Compañía de Jesús</b><br>Llegada: 10:04 | Salida: 10:49<br>Interés: 9.80</div>`)[0];
-                popup_7dd07342f605d47b5567a19393c665d9.setContent(html_81605438cfd6c09592868b3d64c61bfc);
+                var html_8316b936b7d26f044d4e22f989384c35 = $(`<div id="html_8316b936b7d26f044d4e22f989384c35" style="width: 100.0%; height: 100.0%;"><b>1. Iglesia de la Compañía de Jesús</b><br>Llegada: 10:04 | Salida: 10:49<br>Caminata: 4.0 min | Entrada: $5.00</div>`)[0];
+                popup_fc78c833e793f46d010629d05c4089d1.setContent(html_8316b936b7d26f044d4e22f989384c35);
             
         
 
-        marker_8366215017dfb0e08aff820a24a313f3.bindPopup(popup_7dd07342f605d47b5567a19393c665d9)
+        marker_60162c9956ed8636b75d3f19c2954ce8.bindPopup(popup_fc78c833e793f46d010629d05c4089d1)
         ;
 
         
     
     
+            marker_60162c9956ed8636b75d3f19c2954ce8.bindTooltip(
+                `<div>
+                     1. Iglesia de la Compañía de Jesús (10:04)
+                 </div>`,
                 {
-                    const element = marker_8366215017dfb0e08aff820a24a313f3.getElement();
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_60162c9956ed8636b75d3f19c2954ce8.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -411,46 +446,51 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_8366215017dfb0e08aff820a24a313f3.setIcon(icon_8ce92057ecd7e8fdd18cbe1dc58f2d17);
+                marker_60162c9956ed8636b75d3f19c2954ce8.setIcon(div_icon_0a9eed320ef7347c1cd727e8bc2d98f4);
             
     
-            var marker_39d4f67f3637fce14781a3664c6653f6 = L.marker(
+            var marker_0d11c12cfd275da3409ea8c365ff1959 = L.marker(
                 [-0.2206, -78.5156],
                 {
 }
-            ).addTo(map_7fecbecfb71517618b6eb2cd33afa73a);
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
         
     
-            var icon_01f88b78efd0b89faca81135ea6a6c3f = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
+            var div_icon_ce7923cbc5e40c07f0896b354f9f47c4 = L.divIcon({
+  "html": "\u003cdiv style=\"background:#c0392b;color:white;border-radius:50%;width:26px;height:26px;text-align:center;line-height:22px;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,0.4);\"\u003e2\u003c/div\u003e",
+  "className": "empty",
+});
         
     
-        var popup_99960e4ccab355b5ee6e73e18695c249 = L.popup({
-  "maxWidth": 250,
+        var popup_dd86ae37215b5df8aa77f5d694ff5b9e = L.popup({
+  "maxWidth": 260,
 });
 
         
             
-                var html_e1baaa50f9efee6ac45789e0f56564d0 = $(`<div id="html_e1baaa50f9efee6ac45789e0f56564d0" style="width: 100.0%; height: 100.0%;"><b>2. Iglesia y Convento de San Francisco</b><br>Llegada: 10:54 | Salida: 11:44<br>Interés: 9.50</div>`)[0];
-                popup_99960e4ccab355b5ee6e73e18695c249.setContent(html_e1baaa50f9efee6ac45789e0f56564d0);
+                var html_6b524a99c5b39a7b12ea153c1c12ec21 = $(`<div id="html_6b524a99c5b39a7b12ea153c1c12ec21" style="width: 100.0%; height: 100.0%;"><b>2. Iglesia y Convento de San Francisco</b><br>Llegada: 10:54 | Salida: 11:44<br>Caminata: 4.8 min | Entrada: $3.00</div>`)[0];
+                popup_dd86ae37215b5df8aa77f5d694ff5b9e.setContent(html_6b524a99c5b39a7b12ea153c1c12ec21);
             
         
 
-        marker_39d4f67f3637fce14781a3664c6653f6.bindPopup(popup_99960e4ccab355b5ee6e73e18695c249)
+        marker_0d11c12cfd275da3409ea8c365ff1959.bindPopup(popup_dd86ae37215b5df8aa77f5d694ff5b9e)
         ;
 
         
     
     
+            marker_0d11c12cfd275da3409ea8c365ff1959.bindTooltip(
+                `<div>
+                     2. Iglesia y Convento de San Francisco (10:54)
+                 </div>`,
                 {
-                    const element = marker_39d4f67f3637fce14781a3664c6653f6.getElement();
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_0d11c12cfd275da3409ea8c365ff1959.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -458,46 +498,51 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_39d4f67f3637fce14781a3664c6653f6.setIcon(icon_01f88b78efd0b89faca81135ea6a6c3f);
+                marker_0d11c12cfd275da3409ea8c365ff1959.setIcon(div_icon_ce7923cbc5e40c07f0896b354f9f47c4);
             
     
-            var marker_2bda6868dfce7c076ec32c186d01a195 = L.marker(
+            var marker_edc25d5b65cb0251a03e8f8901effcce = L.marker(
                 [-0.2214, -78.5162],
                 {
 }
-            ).addTo(map_7fecbecfb71517618b6eb2cd33afa73a);
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
         
     
-            var icon_f12ad94bb462029e30b83596b46c553d = L.AwesomeMarkers.icon(
-                {
-  "markerColor": "red",
-  "iconColor": "white",
-  "icon": "info-sign",
-  "prefix": "glyphicon",
-  "extraClasses": "fa-rotate-0",
-}
-            );
+            var div_icon_c8657a82d5357c464a72a9e99bde11bb = L.divIcon({
+  "html": "\u003cdiv style=\"background:#c0392b;color:white;border-radius:50%;width:26px;height:26px;text-align:center;line-height:22px;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,0.4);\"\u003e3\u003c/div\u003e",
+  "className": "empty",
+});
         
     
-        var popup_f77fc2f49e6f4ee2d2adbf8403710b2c = L.popup({
-  "maxWidth": 250,
+        var popup_9337d49ec6b42683b83b7d4252cb6743 = L.popup({
+  "maxWidth": 260,
 });
 
         
             
-                var html_b39a29f9b4fc2ecd28a9e71329a286b3 = $(`<div id="html_b39a29f9b4fc2ecd28a9e71329a286b3" style="width: 100.0%; height: 100.0%;"><b>3. Museo Casa del Alabado</b><br>Llegada: 11:46 | Salida: 12:56<br>Interés: 9.20</div>`)[0];
-                popup_f77fc2f49e6f4ee2d2adbf8403710b2c.setContent(html_b39a29f9b4fc2ecd28a9e71329a286b3);
+                var html_f96978a8da713b425e97d4e5c31a13a9 = $(`<div id="html_f96978a8da713b425e97d4e5c31a13a9" style="width: 100.0%; height: 100.0%;"><b>3. Museo Casa del Alabado</b><br>Llegada: 11:46 | Salida: 12:56<br>Caminata: 1.9 min | Entrada: $6.00</div>`)[0];
+                popup_9337d49ec6b42683b83b7d4252cb6743.setContent(html_f96978a8da713b425e97d4e5c31a13a9);
             
         
 
-        marker_2bda6868dfce7c076ec32c186d01a195.bindPopup(popup_f77fc2f49e6f4ee2d2adbf8403710b2c)
+        marker_edc25d5b65cb0251a03e8f8901effcce.bindPopup(popup_9337d49ec6b42683b83b7d4252cb6743)
         ;
 
         
     
     
+            marker_edc25d5b65cb0251a03e8f8901effcce.bindTooltip(
+                `<div>
+                     3. Museo Casa del Alabado (11:46)
+                 </div>`,
                 {
-                    const element = marker_2bda6868dfce7c076ec32c186d01a195.getElement();
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_edc25d5b65cb0251a03e8f8901effcce.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -505,7 +550,33 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_2bda6868dfce7c076ec32c186d01a195.setIcon(icon_f12ad94bb462029e30b83596b46c553d);
+                marker_edc25d5b65cb0251a03e8f8901effcce.setIcon(div_icon_c8657a82d5357c464a72a9e99bde11bb);
             
+    
+            var layer_control_9cbba027639846aaf2ba4fb199eb2293_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_792b71840791cc812db011c2784c6ccb,
+                    "Esri Street" : tile_layer_1ab5288a114e2eb3a712f618602d6b92,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_9cbba027639846aaf2ba4fb199eb2293 = L.control.layers(
+                layer_control_9cbba027639846aaf2ba4fb199eb2293_layers.base_layers,
+                layer_control_9cbba027639846aaf2ba4fb199eb2293_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_0665c9ad7cb5147a25574d4ece9e5521);
+
+        
+    
+            map_0665c9ad7cb5147a25574d4ece9e5521.fitBounds(
+                [[-0.2214, -78.5162], [-0.2201, -78.5123]],
+                {"padding": [35, 35]}
+            );
+        
 </script>
 </html>

@@ -1,0 +1,8 @@
+=== RESERVA DE ITINERARIO — RUTA PATRIMONIAL QUITO ===
+Turista: Turista
+Fecha: miércoles | Hora inicio: 10:00 | Punto inicio: Plaza Grande
+Personas: 1 | Duración total: 120 min | Costo entradas: USD 8.00
+Paradas:
+  1. Museo de Arte Colonial (Llegada: None)
+  2. Iglesia Compañía de Jesús (Llegada: None)
+=======================================================

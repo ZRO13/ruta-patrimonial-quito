@@ -1,5 +1,9 @@
 # 🏛️ Ruta Patrimonial Quito — Guía Turístico con Agentes LangChain + Gemini
 
+Link video: https://www.youtube.com/watch?v=Fck2zrXiWIQ&feature=youtu.be
+
+Proyecto desplegado: https://ruta-patrimonial-quito.streamlit.app/
+
 Asistente conversacional para **Ruta Patrimonial Quito** que recomienda atractivos turísticos del Centro Histórico según los gustos del visitante, planifica itinerarios a pie respetando horarios y reglas operativas, identifica placas patrimoniales mediante visión multimodal y registra reservas.
 
 ## 📦 Instalación
@@ -22,7 +26,7 @@ Asistente conversacional para **Ruta Patrimonial Quito** que recomienda atractiv
    ```bash
    streamlit run app.py
    ```
-   En despliegue (por ejemplo, Streamlit Community Cloud), configura `GOOGLE_API_KEY` en los *Secrets* de la plataforma (usando `.env.example` como referencia).
+   En despliegue (por ejemplo, Streamlit Community Cloud), configura `GOOGLE_API_KEY` en los _Secrets_ de la plataforma (usando `.env.example` como referencia).
 
 ## 🏗️ Arquitectura del Sistema
 
@@ -47,6 +51,7 @@ Chroma RAG   Chroma RAG    OSMnx + Dijkstra  Gemini 3.1   Validación
 ## 🗺️ Algoritmos de Rutas (`src/rutas.py`)
 
 El problema se modela como un **Orienteering Problem** sobre el grafo peatonal `datos_mapa/grafo_centro_historico_walk.graphml` (8,362 nodos):
+
 - **Matriz de tiempos:** `ox.distance.nearest_nodes` + Dijkstra (`nx.single_source_dijkstra_path_length`) a 3.5 km/h.
 - **Estrategia 1 — Heurística Voraz:** Selecciona iterativamente el atractivo factible con mayor razón `interés / (caminata + visita)`. Rápida ($O(n^2)$), útil como línea base.
 - **Estrategia 2 — Búsqueda Exacta (acotada):** Evalúa permutaciones sobre los mejores 8 candidatos para maximizar el interés total cumpliendo:

@@ -1,0 +1,92 @@
+RESERVA #1 | registrada 2026-12-12 21:29
+Turista: Andy | Personas: 2
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:02 — Centro Cultural Metropolitano
+  2. 11:19 — Iglesia Compañía de Jesús
+Duración total: 109 min | Costo total de entradas: USD 18.00 (USD 9.00 por persona x 2)
+------------------------------------------------------------
+RESERVA #2 | registrada 2026-12-13 01:03
+Turista: Andy Torres | Personas: 1
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:06 — Museo de Arte Colonial
+  2. 10:53 — Iglesia El Sagrario
+  3. 11:25 — Iglesia Compañía de Jesús
+  4. 11:59 — Convento de San Francisco
+  5. 12:35 — Plaza de Santa Clara
+Duración total: 170 min | Costo total de entradas: USD 18.00 (USD 18.00 por persona x 1)
+------------------------------------------------------------
+RESERVA #3 | registrada 2026-12-13 01:10
+Turista: Andy Torres | Personas: 2
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:06 — Museo de Arte Colonial
+  2. 10:53 — Iglesia El Sagrario
+  3. 11:25 — Iglesia Compañía de Jesús
+  4. 11:59 — Convento de San Francisco
+  5. 12:35 — Plaza de Santa Clara
+Duración total: 170 min | Costo total de entradas: USD 36.00 (USD 18.00 por persona x 2)
+------------------------------------------------------------
+RESERVA #4 | registrada 2026-12-13 01:46
+Turista: Andy | Personas: 2
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:02 — Centro Cultural Metropolitano
+  2. 11:19 — Iglesia Compañía de Jesús
+Duración total: 109 min | Costo total de entradas: USD 18.00 (USD 9.00 por persona x 2)
+------------------------------------------------------------
+RESERVA #5 | registrada 2026-12-13 01:46
+Turista: Andy Torres | Personas: 1
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:06 — Museo de Arte Colonial
+  2. 10:53 — Iglesia El Sagrario
+  3. 11:25 — Iglesia Compañía de Jesús
+  4. 11:59 — Convento de San Francisco
+  5. 12:35 — Plaza de Santa Clara
+Duración total: 170 min | Costo total de entradas: USD 18.00 (USD 18.00 por persona x 1)
+------------------------------------------------------------
+RESERVA #6 | registrada 2026-12-13 01:46
+Turista: Andy Torres | Personas: 2
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:06 — Museo de Arte Colonial
+  2. 10:53 — Iglesia El Sagrario
+  3. 11:25 — Iglesia Compañía de Jesús
+  4. 11:59 — Convento de San Francisco
+  5. 12:35 — Plaza de Santa Clara
+Duración total: 170 min | Costo total de entradas: USD 36.00 (USD 18.00 por persona x 2)
+------------------------------------------------------------
+RESERVA #7 | registrada 2026-12-13 02:19
+Turista: Andy Quisnia Leon | Personas: 4
+Fecha: 2026-12-13 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:00 — Plaza Grande
+  2. 10:27 — Mercado Central de Quito
+  3. 11:28 — Plaza de Santo Domingo
+  4. 11:51 — Plaza de Santa Clara
+  5. 12:12 — Mercado de San Francisco
+Duración total: 177 min | Costo total de entradas: USD 0.00 (USD 0.00 por persona x 4)
+------------------------------------------------------------
+RESERVA #8 | registrada 2026-12-13 03:13
+Turista: Julio | Personas: 10
+Fecha: 2026-12-16 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:03 — Museo Miguel de Santiago Convento de San Agustín
+  2. 10:53 — Mercado Central de Quito
+  3. 11:52 — Museo de Arte Colonial
+  4. 12:46 — Plaza de Santa Clara
+  5. 13:06 — Mercado de San Francisco
+Duración total: 231 min | Costo total de entradas: USD 60.00 (USD 6.00 por persona x 10)
+------------------------------------------------------------
+RESERVA #9 | registrada 2026-12-13 03:18
+Turista: Julio | Personas: 10
+Fecha: 2026-12-13 | Inicio: 10:00 en Plaza Grande
+Lugares en orden (hora estimada de llegada):
+  1. 10:12 — Mercado Central de Quito
+  2. 11:19 — Plaza de Santa Clara
+  3. 11:40 — Mercado de San Francisco
+  4. 12:37 — Iglesia Compañía de Jesús
+Duración total: 232 min | Costo total de entradas: USD 50.00 (USD 5.00 por persona x 10)
+------------------------------------------------------------
