@@ -1,5 +1,6 @@
 # 🏛️ Ruta Patrimonial Quito — Guía Turístico con Agentes LangChain + Gemini
-
+Link video: https://www.youtube.com/watch?v=Fck2zrXiWIQ&feature=youtu.be
+Pagina desplegada: https://ruta-patrimonial-quito.streamlit.app/
 Asistente conversacional para **Ruta Patrimonial Quito** que recomienda atractivos turísticos del Centro Histórico según los gustos del visitante, planifica itinerarios a pie respetando horarios y reglas operativas, identifica placas patrimoniales mediante visión multimodal y registra reservas.
 
 ## 📦 Instalación
