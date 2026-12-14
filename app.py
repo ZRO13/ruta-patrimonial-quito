@@ -35,6 +35,27 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.markdown(
+    """
+    <style>
+        [data-testid="stToolbarActions"],
+        header a[href*="github.com"],
+        [data-testid="stHeader"] a[href*="github.com"],
+        [data-testid="stToolbar"] a[href*="github.com"],
+        #MainMenu {
+            display: none !important;
+        }
+        [data-testid="collapsedControl"],
+        [data-testid="stSidebarCollapseButton"],
+        [data-testid="stExpandSidebarButton"] {
+            display: flex !important;
+            visibility: visible !important;
+        }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 PUNTOS_INICIO = {
     "Plaza Grande (Independencia)": {"nombre": "Plaza Grande", "lat": -0.2201, "lon": -78.5123},
     "Plaza de San Francisco": {"nombre": "Plaza de San Francisco", "lat": -0.2206, "lon": -78.5153},
